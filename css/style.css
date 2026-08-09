@@ -444,7 +444,7 @@ footer {
     overflow: hidden;
     position: relative;
     font-family: sans-serif;
-    background: linear-gradient(180deg, #5cc0cc 0%, #2f93a7 100%);
+    /*background: linear-gradient(180deg, #5cc0cc 0%, #2f93a7 100%);*/
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 
 }
@@ -469,17 +469,6 @@ footer {
     perspective: 1000px;
 }
 
-.card-back-background-type {
-    height: 100%;
-    border-radius: 24px;
-    overflow: hidden;
-    position: relative;
-    font-family: sans-serif;
-    background: linear-gradient(180deg, #5cc0cc 0%, #2f93a7 100%);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-    border-top-right-radius: 50;
-}
-
 /* back up of .img-new {
     position: relative;
     max-width: 50%;
@@ -492,7 +481,7 @@ footer {
     position: relative;
     max-width: 25%;
     height: auto;
-    top: 20%;
+    top: 25%;
     left: 37%;
     filter: drop-shadow(0px 12px 8px rgba(0, 0, 0, 0.2));
 }
@@ -502,9 +491,48 @@ footer {
     position: relative;
     width: 200%;
     height: 50%;
-    background: white;
+    
     border-bottom-right-radius: 100%;
     border-bottom-left-radius: 100%;
     right: 50%;
+   
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #5cc0cc 0%, #2f93a7 100%);
+}
 
+.pokemon-name {
+    position: relative;
+    left: 27%;
+    top: 15%;
+    font-family: "Arial Black", Gadget, sans-serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffff;
+    font-weight: 400;
+    text-decoration: none;
+    font-style: normal;
+    font-variant: normal;
+    text-transform: none;
+}
+
+.type-pokemon {
+    position: relative;
+    width: 100px;
+    background: #47abbb;
+    border-radius: 20px 20px 20px 20px;
+    left: 41%;
+    text-align: center;
+    top: 25%;
+    font-family: "Arial Black", Gadget, sans-serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffff;
+    font-weight: 400;
+    text-decoration: none;
+    font-style: normal;
+    font-variant: normal;
+    text-transform: none;
 }
