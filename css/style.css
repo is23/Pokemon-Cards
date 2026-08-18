@@ -261,12 +261,16 @@ footer {
 }
 
 .grass {
-    background-color: #007f0080;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%), 
+        linear-gradient(180deg, #75cc5c 0%, #345053 100%)
     
 }
 
 .fire {
-    background-color: #8a1d00cc;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #e1551f 0%, #345053 100%)
 }
 
 .water {
@@ -276,45 +280,132 @@ footer {
 }
 
 .normal {
-    background-color: #f7060678;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #5184b0 0%, #345053 100%)
 }
 
 .ghost {
-    background-color: #4e586bde;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #1a125d 0%, #345053 100%)
 }
 
 .poison {
-    background-color: #37560ead;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #9c5ccc 0%, #345053 100%)
 }
     
 .rock {
-    background-color: #4f6265e3;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #90b7bc 0%, #345053 100%)
 }
 .psychic{
-    background-color: #9865eae0;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #cc5cb4 0%, #345053 100%)
 }
     
 .electric{
-    background-color: #f3cb4ddb;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #e3d92c 0%, #345053 100%)
 }
     
 .ground{
-    background-color: #008080c2;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #a77221 0%, #345053 100%)
+}
+
+.fairy{
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #f892aa 0%, #345053 100%)
 }
 .fighting{
-    background-color: #c51738db;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #ca1313 0%, #345053 100%)
 }
 
 .bug {
-    background-color: #885e40c7;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #41e199 0%, #345053 100%)
 }
 
 .dragon {
-    background-color: #ec8700c7;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #ef9522 0%, #345053 100%);
 }
 
 .ice {
-    background-color: #216198ab;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #5ff7f0 0%, #345053 100%);
+}
+
+.grass-linear {
+    background-image: linear-gradient(180deg, #75cc5c 0%, #345053 100%);
+    
+}
+
+.fire-linear {
+    background-image: linear-gradient(180deg, #e1551f 0%, #345053 100%);
+}
+
+.water-linear {
+    background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
+}
+
+.normal-linear {
+    background-image: linear-gradient(180deg, #5184b0 0%, #345053 100%);
+}
+
+.ghost-linear {
+    background-image: linear-gradient(180deg, #1a125d 0%, #345053 100%);
+}
+
+.poison-linear {
+    background-image: linear-gradient(180deg, #9c5ccc 0%, #345053 100%);
+}
+    
+.rock-linear {
+    background-image: linear-gradient(180deg, #90b7bc 0%, #345053 100%);
+}
+.psychic-linear {
+    background-image: linear-gradient(180deg, #cc5cb4 0%, #345053 100%);
+}
+    
+.electric-linear {
+    background-image: linear-gradient(180deg, #e3d92c 0%, #345053 100%);
+}
+    
+.ground-linear {
+    background-image: linear-gradient(180deg, #a77221 0%, #345053 100%);
+}
+
+.fairy-linear{
+    background-image: linear-gradient(180deg, #f892aa 0%, #345053 100%);
+}
+.fighting-linear {
+    background-image: linear-gradient(180deg, #ca1313 0%, #345053 100%);
+}
+
+.bug-linear {
+    background-image: linear-gradient(180deg, #41e199 0%, #345053 100%);
+}
+
+.dragon-linear {
+    background-image: linear-gradient(180deg, #ef9522 0%, #345053 100%);
+}
+
+.ice-linear {
+    background-image: linear-gradient(180deg, #5ff7f0 0%, #345053 100%);
 }
 
 .grassfont {
@@ -484,7 +575,7 @@ footer {
     max-width: 25%;
     height: auto;
     top: 16%;
-    left: 37%;
+    left: 38%;
     filter: drop-shadow(0px 12px 8px rgba(0, 0, 0, 0.2));
 }
 
@@ -495,9 +586,9 @@ footer {
     border-bottom-right-radius: 100%;
     border-bottom-left-radius: 100%;
     right: 50%;
-    background-image: 
+    /*background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
+        linear-gradient(180deg, #5cc0cc 0%, #345053 100%);*/
 }
 
 .pokemon-name {
@@ -519,7 +610,7 @@ footer {
 .type-pokemon {
     position: relative;
     width: 100px;
-    background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
+    /*background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);*/
     border-radius: 20px 20px 20px 20px;
     left: 41%;
     text-align: center;
@@ -600,7 +691,7 @@ footer {
     border-bottom-right-radius: 8px;
     border-top-left-radius: 20px;
     border-bottom-left-radius: 20px;
-    background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
+    /*background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);*/
     position: relative;
     overflow: hidden;
     left: left;

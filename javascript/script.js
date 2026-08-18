@@ -33,6 +33,16 @@ async function loadArray() {
 
         clone.querySelector(".type-pokemon").textContent = item.types[0].type.name.charAt(0).toUpperCase() + item.types[0].type.name.slice(1);
         
+        clone.querySelector(".type-color-placeholder").classList.add(item.types[0].type.name);
+        clone.querySelector(".type-name-color-placeholder").classList.add(item.types[0].type.name + "-linear");
+        
+        clone.querySelector('.progress-bar-hp').classList.add(item.types[0].type.name + "-linear");
+        clone.querySelector(".progress-bar-attack").classList.add(item.types[0].type.name + "-linear");
+        clone.querySelector(".progress-bar-defense").classList.add(item.types[0].type.name + "-linear");
+        clone.querySelector(".progress-bar-sp-attack").classList.add(item.types[0].type.name + "-linear");
+        clone.querySelector(".progress-bar-sp-defense").classList.add(item.types[0].type.name + "-linear");
+        clone.querySelector(".progress-bar-speed").classList.add(item.types[0].type.name + "-linear");
+
         clone.querySelector(".stat-number-hp").textContent = item.stats[0].base_stat
         clone.querySelector(".stat-number-attack").textContent = item.stats[1].base_stat
         clone.querySelector(".stat-number-defense").textContent = item.stats[2].base_stat
@@ -47,6 +57,8 @@ async function loadArray() {
         clone.querySelector(".progress-bar-sp-defense").style.width = (item.stats[4].base_stat/2).toString() + '%';
         clone.querySelector(".progress-bar-speed").style.width = (item.stats[5].base_stat/2).toString() + '%';
         // Insert the fully populated clone into your live webpage
+
+        
         container.appendChild(clone);
         counter += 1;
     });
