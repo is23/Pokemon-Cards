@@ -270,7 +270,9 @@ footer {
 }
 
 .water {
-    background-color: #003e8ab8;
+    background-image: 
+        radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
+        linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
 }
 
 .normal {
@@ -487,18 +489,15 @@ footer {
 }
 
 .upper-box {
-    
     position: relative;
     width: 200%;
     height: 50%;
-    
     border-bottom-right-radius: 100%;
     border-bottom-left-radius: 100%;
     right: 50%;
-   
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #5cc0cc 0%, #2f93a7 100%);
+        linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
 }
 
 .pokemon-name {
@@ -520,7 +519,7 @@ footer {
 .type-pokemon {
     position: relative;
     width: 100px;
-    background: #47abbb;
+    background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
     border-radius: 20px 20px 20px 20px;
     left: 41%;
     text-align: center;
@@ -601,8 +600,9 @@ footer {
     border-bottom-right-radius: 8px;
     border-top-left-radius: 20px;
     border-bottom-left-radius: 20px;
-    background-color: rgb(43, 194, 83);
+    background-image: linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
     position: relative;
     overflow: hidden;
     left: left;
 }
+

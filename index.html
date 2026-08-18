@@ -14,7 +14,7 @@
                     <img src="images/logo.png" alt="Logo" class="logo-img">
                 </a>
             </header>
-            <div class="flex-main-container">
+            <div class="flex-main-container" id="main-container">
                 <div class="display-card">
                     <div class="card-content">
                         <div class="front">
@@ -213,6 +213,65 @@
                 <p>Footer content</p>
             </footer>
         </div>
+    
+    <!-- Hidden HTML Template -->
+
+    <template id="card-template">
+        <div class="display-card-1">
+            <div class="card-back-background-type">
+                <div class="upper-box type-color-placeholder">
+                    <div class="pokemon-number"></div>
+                    <div class="pokemon-name"></div>
+                    <img class="img-new" alt="pokemonImage" src="/images/allPokemonImages/image1.png">
+                    <div class="type-pokemon"></div>
+                </div>
+                <div class="lower-box">
+                    <div class="stat-name">HP</div>
+                    <div class="stat-number stat-number-hp"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-hp"></span>
+                        </div>
+                    </div>
+                    <div class="stat-name">Attack</div>
+                    <div class="stat-number stat-number-attack"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-attack"></span>
+                        </div>
+                    </div>
+                    <div class="stat-name">Defense</div>
+                    <div class="stat-number stat-number-defense"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-defense"></span>
+                        </div>
+                    </div>
+                    <div class="stat-name">SP. Atk</div>
+                    <div class="stat-number stat-number-sp-attack"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-sp-attack"></span>
+                        </div>
+                    </div>
+                    <div class="stat-name">SP. Def</div>
+                    <div class="stat-number stat-number-sp-defense"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-sp-defense"></span>
+                        </div>
+                    </div>
+                    <div class="stat-name">Speed</div>
+                    <div class="stat-number stat-number-speed"></div>
+                    <div class="stat-bar-cell">
+                        <div class="meter">
+                            <span class="progress-bar progress-bar-speed"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
     <script src="javascript/script.js"></script>
     </body>
 </html>
