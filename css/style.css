@@ -43,90 +43,149 @@ footer {
 .grass {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%), 
-        linear-gradient(180deg, #75cc5c 0%, #345053 100%)
-    
+        linear-gradient(180deg, #75cc5c 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .fire {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #e1551f 0%, #345053 100%)
+        linear-gradient(180deg, #e1551f 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .water {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
         linear-gradient(180deg, #5cc0cc 0%, #345053 100%);
+    
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .normal {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #5184b0 0%, #345053 100%)
+        linear-gradient(180deg, #5184b0 0%, #345053 100%);
+    
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .ghost {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #1a125d 0%, #345053 100%)
+        linear-gradient(180deg, #1a125d 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .poison {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #9c5ccc 0%, #345053 100%)
+        linear-gradient(180deg, #9c5ccc 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
     
 .rock {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #90b7bc 0%, #345053 100%)
+        linear-gradient(180deg, #90b7bc 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 .psychic{
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #cc5cb4 0%, #345053 100%)
+        linear-gradient(180deg, #cc5cb4 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
     
 .electric{
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #e3d92c 0%, #345053 100%)
+        linear-gradient(180deg, #e3d92c 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
     
 .ground{
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #a77221 0%, #345053 100%)
+        linear-gradient(180deg, #a77221 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .fairy{
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #f892aa 0%, #345053 100%)
+        linear-gradient(180deg, #f892aa 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 .fighting{
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #ca1313 0%, #345053 100%)
+        linear-gradient(180deg, #ca1313 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .bug {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
-        linear-gradient(180deg, #41e199 0%, #345053 100%)
+        linear-gradient(180deg, #41e199 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .dragon {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
         linear-gradient(180deg, #ef9522 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .ice {
     background-image: 
         radial-gradient(circle farthest-side at center top, rgba(255, 255, 255, 0) 75%, rgb(255, 255, 255) 50%),
         linear-gradient(180deg, #5ff7f0 0%, #345053 100%);
+
+    /* ADDED these 2 lines for Safari */
+    outline: 5px solid #ffffff;
+    outline-offset: -1px;
 }
 
 .grass-linear {
